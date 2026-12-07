@@ -16,4 +16,4 @@ jobs:
 
     steps:
       - name: deploy message
-        run: echo "Deploying app..."
+        run: echo " Deploy app configuration updated"
